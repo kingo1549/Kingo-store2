@@ -60,3 +60,6 @@ drop policy if exists "Admin borra imagenes" on storage.objects;
 create policy "Admin borra imagenes" on storage.objects
   for delete to authenticated
   using (bucket_id = 'product-images' and public.is_kingo_admin());
+
+-- Pedidos con código corto: ver migración "orders" en Supabase
+-- (tabla public.orders + funciones create_order(jsonb) y get_order(text), security definer)
