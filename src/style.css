@@ -280,3 +280,5 @@ footer .logo{transform:none;font-size:15px;gap:8px}
 footer .logo svg{width:30px;height:30px}
 footer>span{line-height:1;padding-left:14px;border-left:1px solid var(--line)}
 @media(max-width:650px){footer{gap:10px}footer>span{font-size:12px;padding-left:10px}}
+footer{justify-content:space-between}
+footer>span{border-left:0;padding-left:0}
